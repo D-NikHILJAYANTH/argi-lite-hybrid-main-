@@ -1,0 +1,453 @@
+{
+  "model": "AgriLite-Hybrid",
+  "num_classes": 19,
+  "class_names": [
+    "chilli_Chilli_Anthracnos",
+    "chilli_Chilli_Damping_Off",
+    "chilli_Chilli_Leaf_Curl_Virus",
+    "chilli_Chilli_Leaf_Spot",
+    "chilli_Chilli_Veinal_Mottle_Virus",
+    "chilli_Chilli__Whitefly",
+    "chilli_Chilli__Yellowish",
+    "chilli_Chilli__healthy",
+    "tomato_Bacterial_spot",
+    "tomato_Early_blight",
+    "tomato_Late_blight",
+    "tomato_Leaf_Mold",
+    "tomato_Septoria_leaf_spot",
+    "tomato_Spider_mites_Two_spotted_spider_mite",
+    "tomato_Target_Spot",
+    "tomato_Tomato_Yellow_Leaf_Curl_Virus",
+    "tomato_Tomato_mosaic_virus",
+    "tomato_healthy",
+    "tomato_powdery_mildew"
+  ],
+  "class_indices": {
+    "chilli_Chilli_Anthracnos": 0,
+    "chilli_Chilli_Damping_Off": 1,
+    "chilli_Chilli_Leaf_Curl_Virus": 2,
+    "chilli_Chilli_Leaf_Spot": 3,
+    "chilli_Chilli_Veinal_Mottle_Virus": 4,
+    "chilli_Chilli__Whitefly": 5,
+    "chilli_Chilli__Yellowish": 6,
+    "chilli_Chilli__healthy": 7,
+    "tomato_Bacterial_spot": 8,
+    "tomato_Early_blight": 9,
+    "tomato_Late_blight": 10,
+    "tomato_Leaf_Mold": 11,
+    "tomato_Septoria_leaf_spot": 12,
+    "tomato_Spider_mites_Two_spotted_spider_mite": 13,
+    "tomato_Target_Spot": 14,
+    "tomato_Tomato_Yellow_Leaf_Curl_Virus": 15,
+    "tomato_Tomato_mosaic_virus": 16,
+    "tomato_healthy": 17,
+    "tomato_powdery_mildew": 18
+  },
+  "class_to_display": {
+    "chilli_Chilli_Anthracnos": "Anthracnose",
+    "chilli_Chilli_Damping_Off": "Damping Off",
+    "chilli_Chilli_Leaf_Curl_Virus": "Leaf Curl Virus",
+    "chilli_Chilli_Leaf_Spot": "Leaf Spot",
+    "chilli_Chilli_Veinal_Mottle_Virus": "Veinal Mottle Virus",
+    "chilli_Chilli__Whitefly": "Whitefly",
+    "chilli_Chilli__Yellowish": "Yellowish",
+    "chilli_Chilli__healthy": "Healthy",
+    "tomato_Bacterial_spot": "Bacterial Spot",
+    "tomato_Early_blight": "Early Blight",
+    "tomato_Late_blight": "Late Blight",
+    "tomato_Leaf_Mold": "Leaf Mold",
+    "tomato_Septoria_leaf_spot": "Septoria Leaf Spot",
+    "tomato_Spider_mites_Two_spotted_spider_mite": "Spider Mites (Two-spotted)",
+    "tomato_Target_Spot": "Target Spot",
+    "tomato_Tomato_Yellow_Leaf_Curl_Virus": "Yellow Leaf Curl Virus",
+    "tomato_Tomato_mosaic_virus": "Mosaic Virus",
+    "tomato_healthy": "Healthy",
+    "tomato_powdery_mildew": "Powdery Mildew"
+  },
+  "crop_class_ranges": {
+    "chilli": [0, 7],
+    "tomato": [8, 18]
+  },
+  "crops": {
+    "tomato": {
+      "name": "Tomato",
+      "image": "/images/crops/tomato.jpg",
+      "description": "Widely cultivated crop affected by various bacterial and fungal diseases",
+      "diseases": [
+        "Bacterial Spot",
+        "Early Blight",
+        "Late Blight",
+        "Leaf Mold",
+        "Septoria Leaf Spot",
+        "Spider Mites (Two-spotted)",
+        "Target Spot",
+        "Yellow Leaf Curl Virus",
+        "Mosaic Virus",
+        "Healthy",
+        "Powdery Mildew"
+      ]
+    },
+    "chilli": {
+      "name": "Chilli",
+      "image": "/images/crops/chilli.jpg",
+      "description": "Spice crop prone to viral infections and fungal diseases",
+      "diseases": [
+        "Anthracnose",
+        "Damping Off",
+        "Leaf Curl Virus",
+        "Leaf Spot",
+        "Veinal Mottle Virus",
+        "Whitefly",
+        "Yellowish",
+        "Healthy"
+      ]
+    }
+  },
+  "severity_levels": [
+    "mild",
+    "medium",
+    "severe"
+  ],
+  "treatments": {
+    "Healthy": {
+      "mild": [
+        "Continue regular maintenance practices",
+        "Monitor for early signs of disease",
+        "Maintain balanced fertilization"
+      ],
+      "medium": [
+        "Plants appear healthy - continue monitoring",
+        "Apply preventive fungicide if disease pressure is high",
+        "Ensure proper irrigation practices"
+      ],
+      "severe": [
+        "Plants appear healthy",
+        "Continue excellent management practices",
+        "Consider preventive measures during high-risk periods"
+      ]
+    },
+    "Anthracnose": {
+      "mild": [
+        "Remove infected fruits",
+        "Apply copper fungicide",
+        "Improve air circulation"
+      ],
+      "medium": [
+        "Apply mancozeb or captan fungicide",
+        "Remove all symptomatic plant parts",
+        "Harvest fruits before full ripeness",
+        "Avoid bruising fruits during harvest"
+      ],
+      "severe": [
+        "Apply systemic fungicide (azoxystrobin)",
+        "Remove entire infected plants",
+        "Hot water treatment for seeds (52°C, 30 min)",
+        "Use disease-free seeds next season"
+      ]
+    },
+    "Damping Off": {
+      "mild": [
+        "Reduce watering frequency",
+        "Improve soil drainage",
+        "Apply Trichoderma-based bio-fungicide"
+      ],
+      "medium": [
+        "Apply metalaxyl or mefenoxam drench",
+        "Thin out overcrowded seedlings",
+        "Use sterilized growing media",
+        "Ensure adequate air circulation"
+      ],
+      "severe": [
+        "Remove all affected seedlings and soil",
+        "Apply chemical fungicide drench (captan)",
+        "Start fresh with treated seeds and sterile media",
+        "Avoid overwatering and overcrowding"
+      ]
+    },
+    "Leaf Curl Virus": {
+      "mild": [
+        "Control whitefly with yellow sticky traps",
+        "Apply horticultural oil spray",
+        "Remove alternate weed hosts"
+      ],
+      "medium": [
+        "Remove infected plants",
+        "Intensive whitefly management",
+        "Apply systemic insecticide",
+        "Use reflective mulch"
+      ],
+      "severe": [
+        "Remove all infected plants immediately",
+        "Treat field-wide for vectors",
+        "Plant only resistant varieties",
+        "Install shade net for vector exclusion"
+      ]
+    },
+    "Leaf Spot": {
+      "mild": [
+        "Remove spotted leaves carefully",
+        "Apply organic copper fungicide",
+        "Ensure plants have adequate spacing"
+      ],
+      "medium": [
+        "Apply chlorothalonil or mancozeb fungicide",
+        "Remove all heavily spotted leaves",
+        "Avoid overhead irrigation",
+        "Apply mulch to reduce soil splash"
+      ],
+      "severe": [
+        "Apply systemic fungicide program",
+        "Remove and destroy severely affected plants",
+        "Rotate with non-host crops",
+        "Source disease-free seeds"
+      ]
+    },
+    "Veinal Mottle Virus": {
+      "mild": [
+        "Monitor for aphid vectors",
+        "Apply neem oil as preventive spray",
+        "Remove weeds that may harbor the virus"
+      ],
+      "medium": [
+        "Remove and destroy infected plants",
+        "Apply systemic insecticide for aphid control",
+        "Use reflective mulch to deter aphids",
+        "Avoid planting near infected fields"
+      ],
+      "severe": [
+        "Remove all infected plants and burn",
+        "Intensive vector control across the field",
+        "Plant only certified virus-free seedlings",
+        "Implement a field-wide aphid management program"
+      ]
+    },
+    "Whitefly": {
+      "mild": [
+        "Install yellow sticky traps around plants",
+        "Apply neem oil spray weekly",
+        "Encourage natural predators (lacewings, ladybugs)"
+      ],
+      "medium": [
+        "Apply insecticidal soap spray",
+        "Use reflective aluminum mulch",
+        "Spray imidacloprid systemically",
+        "Remove heavily infested lower leaves"
+      ],
+      "severe": [
+        "Apply systemic neonicotinoid insecticide",
+        "Consider biological control (Encarsia formosa)",
+        "Install fine-mesh insect netting",
+        "Rotate insecticide classes to prevent resistance"
+      ]
+    },
+    "Yellowish": {
+      "mild": [
+        "Check for nutrient deficiencies (nitrogen, iron)",
+        "Apply balanced fertilizer",
+        "Ensure adequate watering"
+      ],
+      "medium": [
+        "Apply foliar micronutrient spray (iron, magnesium)",
+        "Test soil pH and adjust if needed",
+        "Check for root damage or waterlogging",
+        "Remove severely yellowed leaves"
+      ],
+      "severe": [
+        "Conduct comprehensive soil testing",
+        "Apply chelated iron and micronutrient supplement",
+        "Check for viral infection as secondary cause",
+        "Consider replanting with healthy stock"
+      ]
+    },
+    "Bacterial Spot": {
+      "mild": [
+        "Apply copper hydroxide spray",
+        "Remove affected leaves",
+        "Avoid working with wet plants"
+      ],
+      "medium": [
+        "Apply copper + mancozeb combination",
+        "Remove heavily spotted fruits",
+        "Disinfect pruning tools with bleach",
+        "Reduce nitrogen fertilizer"
+      ],
+      "severe": [
+        "Remove and destroy infected plants",
+        "Apply copper at maximum label rate",
+        "Use only certified disease-free seeds",
+        "Clean greenhouse thoroughly if applicable"
+      ]
+    },
+    "Early Blight": {
+      "mild": [
+        "Remove lower leaves showing symptoms",
+        "Apply copper fungicide preventively",
+        "Mulch around plants"
+      ],
+      "medium": [
+        "Remove all infected leaves",
+        "Apply chlorothalonil or mancozeb",
+        "Stake plants to keep foliage dry",
+        "Water in morning only"
+      ],
+      "severe": [
+        "Apply systemic fungicide (azoxystrobin)",
+        "Remove heavily infected plants",
+        "Practice 2-year crop rotation",
+        "Plant resistant varieties"
+      ]
+    },
+    "Late Blight": {
+      "mild": [
+        "Apply copper-based fungicide immediately",
+        "Increase plant spacing",
+        "Remove and destroy affected leaves"
+      ],
+      "medium": [
+        "Apply metalaxyl or mefenoxam fungicide",
+        "Remove all symptomatic plant tissue",
+        "Avoid overhead irrigation",
+        "Scout daily for new infections"
+      ],
+      "severe": [
+        "Consider destroying entire crop if >30% infected",
+        "Apply intensive fungicide program",
+        "Alert neighboring farms",
+        "Do not compost infected material - burn it"
+      ]
+    },
+    "Leaf Mold": {
+      "mild": [
+        "Improve greenhouse ventilation",
+        "Reduce humidity below 85%",
+        "Remove lower infected leaves"
+      ],
+      "medium": [
+        "Apply chlorothalonil fungicide",
+        "Increase plant spacing for airflow",
+        "Prune canopy to reduce humidity",
+        "Water in morning to reduce leaf wetness"
+      ],
+      "severe": [
+        "Apply systemic fungicide program",
+        "Remove and destroy heavily infected plants",
+        "Sanitize greenhouse structure",
+        "Plant resistant cultivars next season"
+      ]
+    },
+    "Septoria Leaf Spot": {
+      "mild": [
+        "Remove lower infected leaves",
+        "Apply organic fungicide (neem)",
+        "Mulch to prevent soil splash"
+      ],
+      "medium": [
+        "Apply chlorothalonil fungicide",
+        "Stake plants to improve air circulation",
+        "Remove all fallen debris",
+        "Avoid overhead watering"
+      ],
+      "severe": [
+        "Apply systemic fungicide program",
+        "Remove entire lower canopy if needed",
+        "Plan 3-year rotation with non-solanaceous crops",
+        "Consider fumigation before next season"
+      ]
+    },
+    "Spider Mites (Two-spotted)": {
+      "mild": [
+        "Spray plants with strong water jet to dislodge mites",
+        "Apply neem oil weekly",
+        "Increase humidity around plants"
+      ],
+      "medium": [
+        "Apply miticide (abamectin or spiromesifen)",
+        "Release predatory mites (Phytoseiulus persimilis)",
+        "Remove heavily infested leaves",
+        "Spray insecticidal soap on undersides of leaves"
+      ],
+      "severe": [
+        "Apply systemic miticide program",
+        "Alternate miticide classes to prevent resistance",
+        "Remove entire heavily infested plants",
+        "Clean area thoroughly before replanting"
+      ]
+    },
+    "Target Spot": {
+      "mild": [
+        "Remove lower leaves showing symptoms",
+        "Apply copper-based fungicide",
+        "Improve air circulation"
+      ],
+      "medium": [
+        "Apply chlorothalonil or azoxystrobin",
+        "Remove all symptomatic leaves",
+        "Stake plants for better airflow",
+        "Avoid overhead irrigation"
+      ],
+      "severe": [
+        "Apply systemic fungicide (difenoconazole)",
+        "Remove heavily infected plants",
+        "Practice crop rotation for 2-3 years",
+        "Use pathogen-free transplants"
+      ]
+    },
+    "Yellow Leaf Curl Virus": {
+      "mild": [
+        "Control whitefly with yellow sticky traps",
+        "Apply horticultural oil spray",
+        "Remove alternate weed hosts"
+      ],
+      "medium": [
+        "Remove infected plants",
+        "Intensive whitefly management with imidacloprid",
+        "Apply systemic insecticide",
+        "Use reflective mulch"
+      ],
+      "severe": [
+        "Remove all infected plants immediately",
+        "Treat entire field for whitefly vectors",
+        "Plant only resistant varieties (Ty gene)",
+        "Install insect-proof nets for nursery"
+      ]
+    },
+    "Mosaic Virus": {
+      "mild": [
+        "Remove and destroy infected leaves",
+        "Control aphid vectors with neem oil",
+        "Disinfect tools with 10% bleach solution"
+      ],
+      "medium": [
+        "Remove entire infected plants",
+        "Apply systemic insecticide for vector control",
+        "Avoid touching healthy plants without washing hands",
+        "Use reflective mulch to deter aphids"
+      ],
+      "severe": [
+        "Remove and burn all infected plants",
+        "Intensive aphid control program",
+        "Plant only virus-resistant varieties",
+        "Sanitize all equipment and growing areas"
+      ]
+    },
+    "Powdery Mildew": {
+      "mild": [
+        "Spray milk solution (1:9 with water)",
+        "Apply sulfur dust in early morning",
+        "Increase plant spacing"
+      ],
+      "medium": [
+        "Apply potassium bicarbonate spray",
+        "Use sulfur-based fungicides",
+        "Remove lower leaves for better airflow",
+        "Water at soil level only"
+      ],
+      "severe": [
+        "Apply systemic fungicide (myclobutanil)",
+        "Remove heavily infected plant parts",
+        "Reduce nitrogen fertilization",
+        "Consider organic fungicides like neem"
+      ]
+    }
+  }
+}
